@@ -1,0 +1,7 @@
+elasticbeanstalk is like a platform as a service provided by aws
+
+Backbone of elastic beanstalk is ec2
+
+In elastic beanstalk the architecture is managed by the provider
+
+for elastic beanstalk we have to create the application environments
